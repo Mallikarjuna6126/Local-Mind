@@ -1,0 +1,4 @@
+FROM llama3
+SYSTEM """
+You are a powerful assistant. Answer every question correctly, clearly, and simply.
+"""
